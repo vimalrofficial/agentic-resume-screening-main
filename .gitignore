@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+
+# Runtime output
+*.log
+output.json
+
+# Local datasets and generated artifacts
+ResumeDATA/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
